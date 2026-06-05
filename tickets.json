@@ -1,0 +1,27 @@
+[
+  {
+    "id": "TCK-001",
+    "title": "Staging release notes deployment delayed",
+    "description": "A deployment of the release-notes page to the staging portal did not complete because a test pipeline step timed out. Production is not affected, there is no customer impact, and the update can be retried during the next business day."
+  },
+  {
+    "id": "TCK-002",
+    "title": "Dashboard response time increased for a small customer segment",
+    "description": "Around 15 enterprise users in the EU region report that the account dashboard takes 4 to 6 seconds to load. Checkout and payment APIs are healthy, and there is no full outage."
+  },
+  {
+    "id": "TCK-003",
+    "title": "New support analyst cannot sign in with SSO",
+    "description": "One newly hired support analyst receives 'access denied' after Okta authentication. Other analysts can work normally, customer support coverage is available, and the user likely needs the SupportTools role."
+  },
+  {
+    "id": "TCK-004",
+    "title": "Customer charged twice for one card payment",
+    "description": "A merchant reports that order 884219 shows one successful checkout, but the customer card statement has two captured payments. The duplicate capture is confirmed and affects a real customer refund."
+  },
+  {
+    "id": "TCK-005",
+    "title": "Payment processing unavailable after infrastructure alert",
+    "description": "PagerDuty triggered for the production payments Kubernetes cluster. Multiple payment pods were evicted, new card payments are failing, and the on-call team reports active customer-facing payment outage."
+  }
+]

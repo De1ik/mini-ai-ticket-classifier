@@ -1,0 +1,52 @@
+[
+  {
+    "ticket_id": "TCK-001",
+    "status": "ok",
+    "classification": {
+      "category": "Development",
+      "priority": "low",
+      "summary": "Staging release-notes deployment delayed",
+      "recommended_action": "Retry deployment during next business day"
+    }
+  },
+  {
+    "ticket_id": "TCK-002",
+    "status": "ok",
+    "classification": {
+      "category": "Performance",
+      "priority": "medium",
+      "summary": "Increased response time for EU dashboard (15 users)",
+      "recommended_action": "Investigate performance issue on EU account dashboards"
+    }
+  },
+  {
+    "ticket_id": "TCK-003",
+    "status": "ok",
+    "classification": {
+      "category": "Identity Management",
+      "priority": "medium",
+      "summary": "New support analyst unable to sign in with SSO (access denied)",
+      "recommended_action": "Assign SupportTools role to the affected user via Okta admin console"
+    }
+  },
+  {
+    "ticket_id": "TCK-004",
+    "status": "ok",
+    "classification": {
+      "category": "Payments",
+      "priority": "high",
+      "summary": "Duplicate payment capture for order 884219 affecting real customer refund",
+      "recommended_action": "Investigate duplicate payment issue and issue appropriate refund to the customer"
+    }
+  },
+  {
+    "ticket_id": "TCK-005",
+    "status": "ok",
+    "classification": {
+      "category": "Payments",
+      "priority": "critical",
+      "summary": "Payment processing outage after infrastructure alert",
+      "recommended_action": "Investigate Kubernetes cluster issue, restore evicted pods and ensure card payments functionality"
+    }
+  }
+]
